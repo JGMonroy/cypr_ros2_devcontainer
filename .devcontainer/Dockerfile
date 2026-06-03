@@ -40,14 +40,14 @@ RUN echo "source /opt/ros/${ROS_DISTRO}/setup.bash" >> ~/.bashrc
 # Download and extract CoppeliaSim Edu (Adjust version/link as needed for your course)
 # We place it in /opt/coppeliasim so it is accessible globally
 # Coppelia EDU 4_7 (Ubuntu 24.04)
-RUN wget -q https://www.coppeliarobotics.com/files/CoppeliaSim_Edu_V4_7_0_Ubuntu24_04.tar.xz -O /tmp/coppeliasim.tar.xz && \
-    mkdir -p /opt/coppeliasim && \
-    tar -xJf /tmp/coppeliasim.tar.xz -C /opt/coppeliasim --strip-components=1 && \
-    rm /tmp/coppeliasim.tar.xz
+#RUN wget -q https://www.coppeliarobotics.com/files/CoppeliaSim_Edu_V4_7_0_Ubuntu24_04.tar.xz -O /tmp/coppeliasim.tar.xz && \
+#    mkdir -p /opt/coppeliasim && \
+#    tar -xJf /tmp/coppeliasim.tar.xz -C /opt/coppeliasim --strip-components=1 && \
+#    rm /tmp/coppeliasim.tar.xz
 
 # Set Environment Variables so the system always knows where CoppeliaSim lives
-ENV COPPELIASIM_ROOT_DIR=/opt/coppeliasim
-ENV PATH="${PATH}:${COPPELIASIM_ROOT_DIR}"
+#ENV COPPELIASIM_ROOT_DIR=/opt/coppeliasim
+#ENV PATH="${PATH}:${COPPELIASIM_ROOT_DIR}"
 
 # Create the ROS2 workspace directory structure
 ENV WORKSPACE_DIR=/home/$USERNAME/cypr_ws
